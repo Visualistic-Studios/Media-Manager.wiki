@@ -1,6 +1,6 @@
 
 <p class="aligncenter">
-<img src="https://raw.githubusercontent.com/Visualistic-Studios/Media-Manager/release/wiki/img/Media-Manager-Title%20-%20Transparent%20-%20Full.png"></img>
+<img src="https://raw.githubusercontent.com/Visualistic-Studios/Media-Manager/release/wiki/img/Media-Manager-Title%20-%20Transparent%20-%20Partial.png"></img>
 </p>
 
 ## 🔍 Overview 
