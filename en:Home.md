@@ -1,5 +1,7 @@
-<img src="https://raw.githubusercontent.com/Visualistic-Studios/Media-Manager/release/wiki/img/Media-Manager-Title%20-%20Transparent%20-%20Full.png"></img>
 
+<p class="aligncenter">
+<img src="https://raw.githubusercontent.com/Visualistic-Studios/Media-Manager/release/wiki/img/Media-Manager-Title%20-%20Transparent%20-%20Fitted.png"></img>
+</p>
 
 ## 🔍 Overview 
 > Schedule, Review, & Analyze your Social Media posts with unrestricted freedom; regardless of platform. Features like Global [Mentions](https://github.com/Visualistic-Studios/Media-Manager/issues/60) and [Locations](https://github.com/Visualistic-Studios/Media-Manager/issues/77), Post [Formatting Rules](https://github.com/Visualistic-Studios/Media-Manager/issues/37), and [more](https://github.com/Visualistic-Studios/Media-Manager/projects/1) to make cross-platform marketing manageable. 
