@@ -20,3 +20,5 @@
 ### Give
 - [Drop us a Suggestion 📨](https://github.com/Visualistic-Studios/Media-Manager/discussions/categories/ideas)
 - Consider [Contributing 🧑‍💻](https://github.com/Visualistic-Studios/Media-Manager/wiki/Contributing)
+
+[![](https://discord.com/api/guilds/998509214127370271/widget.png)](https://discord.gg/uUtwUXzRAq)
