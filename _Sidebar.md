@@ -4,6 +4,8 @@
 - [FAQ ❓](https://github.com/Visualistic-Studios/Media-Manager/wiki/FAQ)
 - [Download 💿](https://github.com/Visualistic-Studios/Media-Manager/releases)
 - [Documentation 🖥](https://github.com/Visualistic-Studios/Media-Manager/wiki/Documentation)
+     - [Users](https://github.com/Visualistic-Studios/Media-Manager/wiki/User-Documentation) 🧑‍💻
+     - [Developers](https://github.com/Visualistic-Studios/Media-Manager/wiki/Developer-Documentation) 🔧
 - [Languages ✏️](https://github.com/Visualistic-Studios/Media-Manager/wiki/Languages)
 
 
