@@ -5,4 +5,4 @@ Being built in my free time, I help where I can with problems but make no promis
 
 ## How to get Support
 
-Join the [Community](https://github.com/Visualistic-Studios/Media-Manager/wiki/en:Community) & then find the `#support` channel, it's waiting for you!
+Reach out in the [Community](https://github.com/Visualistic-Studios/Media-Manager/wiki/en:Community), we're waiting for you!
